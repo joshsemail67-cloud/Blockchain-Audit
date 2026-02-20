@@ -1,0 +1,42 @@
+[
+    {
+        "index": 0,
+        "timestamp": "Thu Feb 19 14:37:51 2026",
+        "event_data": "Genesis Audit Log Initialized",
+        "previous_hash": "0",
+        "hash": "e33b2ee117f1c7402b96d7bd4577076e993ed764da94a57baf8d2a9725db2f80"
+    },
+    {
+        "index": 1,
+        "timestamp": "Thu Feb 19 14:37:51 2026",
+        "event_data": {
+            "user": "joshu",
+            "action": "Login Success",
+            "system_id": "SRV-001"
+        },
+        "previous_hash": "e33b2ee117f1c7402b96d7bd4577076e993ed764da94a57baf8d2a9725db2f80",
+        "hash": "b2d872095eff73ee190e02a8fbefe48b0b702ebaa1d8b098f00a34f18c0fa74f"
+    },
+    {
+        "index": 2,
+        "timestamp": "Thu Feb 19 14:37:51 2026",
+        "event_data": {
+            "user": "admin",
+            "action": "Firewall Rule Update",
+            "system_id": "FW-01"
+        },
+        "previous_hash": "b2d872095eff73ee190e02a8fbefe48b0b702ebaa1d8b098f00a34f18c0fa74f",
+        "hash": "bbcc12d3bd8cb84f3ce606952e47d56a14a4901d7e81fec60d16e253f407d9f9"
+    },
+    {
+        "index": 3,
+        "timestamp": "Thu Feb 19 14:37:51 2026",
+        "event_data": {
+            "user": "joshu",
+            "action": "Access Denied - Restricted Folder",
+            "system_id": "DB-FINANCE"
+        },
+        "previous_hash": "bbcc12d3bd8cb84f3ce606952e47d56a14a4901d7e81fec60d16e253f407d9f9",
+        "hash": "f55345ed4f6f4fb6543b517c8711a10b221d9ae7d1ef38b777bf5faf46b2b11d"
+    }
+]
